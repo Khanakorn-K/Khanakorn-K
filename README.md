@@ -8,7 +8,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://scontent.fbkk21-1.fna.fbcdn.net/v/t39.30808-6/749514493_2839101513112175_6394581837093691715_n.jpg?stp=dst-jpg_tt6&cstp=mx1482x1469&ctp=s1482x1469&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEDebHkQuxSWKHXJJ1VJ8NXweIHaEEzKufB4gdoQTMq5z4B6mXJIShPgXkXlknZbI8PT3sZF1DlryzW-1NgfH8T&_nc_ohc=--3LJEMiF7UQ7kNvwGaBeSf&_nc_oc=AdoN99sRWMnSh_ihiqpfEnNfwMFFyyIR5yIRY-18AyDO5eVdHzh2xlypQ5o8sm_RUpY&_nc_zt=23&_nc_ht=scontent.fbkk21-1.fna&_nc_gid=5_N4VGSohDtinRz6RUMEXw&_nc_ss=7b3a8&oh=00_AQXnLtFkjtmOQpvWKyutd9ATYcHwpqAsGBjknUV7ujeQXA&oe=6B130613" />
+<!-- <img data-importer="image" align="right" height="150" src="https://scontent.fbkk21-1.fna.fbcdn.net/v/t39.30808-6/749514493_2839101513112175_6394581837093691715_n.jpg?stp=dst-jpg_tt6&cstp=mx1482x1469&ctp=s1482x1469&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEDebHkQuxSWKHXJJ1VJ8NXweIHaEEzKufB4gdoQTMq5z4B6mXJIShPgXkXlknZbI8PT3sZF1DlryzW-1NgfH8T&_nc_ohc=--3LJEMiF7UQ7kNvwGaBeSf&_nc_oc=AdoN99sRWMnSh_ihiqpfEnNfwMFFyyIR5yIRY-18AyDO5eVdHzh2xlypQ5o8sm_RUpY&_nc_zt=23&_nc_ht=scontent.fbkk21-1.fna&_nc_gid=5_N4VGSohDtinRz6RUMEXw&_nc_ss=7b3a8&oh=00_AQXnLtFkjtmOQpvWKyutd9ATYcHwpqAsGBjknUV7ujeQXA&oe=6B130613" /> -->
 
 <div data-importer="text" align="left">
   🔭 Building event-driven microservices with <b>Go (Fiber / Gin)</b> and <b>RabbitMQ</b><br/>
